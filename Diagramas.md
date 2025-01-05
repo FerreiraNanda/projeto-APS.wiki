@@ -319,6 +319,7 @@ Proporcionar ao jogador uma experiência de jogo interativa, onde ele possa:
 * A senha é redefinida com sucesso.
 * O usuário pode utilizar a nova senha para realizar login.
 
+# Diagramas de Sequências
 # Diagrama de Classes
 # Arquitetura da Aplicação
 
