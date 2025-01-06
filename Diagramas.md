@@ -83,7 +83,7 @@ Proporcionar ao jogador uma experiência de jogo interativa, onde ele possa:
 
 1. O jogador acessa a Tela do Jogo após o login.
 
-2. O sistema exibe a pergunta atual, juntamente com quatro alternativas de resposta.
+2. O sistema exibe a pergunta atual, juntamente com cinco alternativas de resposta.
 
 3. O jogador escolhe uma das alternativas:
 
@@ -320,6 +320,39 @@ Proporcionar ao jogador uma experiência de jogo interativa, onde ele possa:
 * O usuário pode utilizar a nova senha para realizar login.
 
 # Diagramas de Sequências
+## Cadastrar Usuário
+![Diagrama sem nome (1)-Page-1 drawio](https://github.com/user-attachments/assets/55a5ecc5-950a-45ca-97f8-89a047625bc7)
+
+## Tela do Jogo
+![Diagrama sem nome (1)-Página-2 drawio](https://github.com/user-attachments/assets/9839543d-857f-4ab5-9dfa-b1507100f84a)
+
+## Página de Usuário
+![Diagrama sem nome (1)-Página-3 drawio](https://github.com/user-attachments/assets/0e6737cf-4e40-4940-a416-8982fc9c86ca)
+
+## Ranking do Jogo
+![Diagrama sem nome (1)-Página-4 drawio](https://github.com/user-attachments/assets/ce32bc77-7535-4248-bf90-d9f395e5dd91)
+
+## Redefinição de Senha
+![Diagrama sem nome (1)-Página-5 drawio](https://github.com/user-attachments/assets/c21823f8-ed94-4f80-9ee1-8b2a0c079fb6)
+
 # Diagrama de Classes
+
+## Cadastrar Usuário
+![classes (2)-Page-1 drawio](https://github.com/user-attachments/assets/12403c21-015e-4703-a461-54d4aab1d368)
+
+## Tela do Jogo
+![classes (2)-Página-2 drawio](https://github.com/user-attachments/assets/2cad4ba5-6002-4e4f-89df-3afae24bc022)
+
+## Página de Usuário
+![classes (2)-Página-3 drawio](https://github.com/user-attachments/assets/febd63fa-3ab6-4935-b1ef-d1878f7f0647)
+
+## Ranking do Jogo
+![classes (2)-Página-4 drawio](https://github.com/user-attachments/assets/cb657018-2798-47b3-a2fb-303de86616f3)
+
+## Redefinição de Senha
+![classes (2)-Página-5 drawio](https://github.com/user-attachments/assets/b0f51076-f9ae-481a-8ec6-dce23f6f1c76)
+
 # Arquitetura da Aplicação
+
+![show do milhao obi-Página-2 drawio](https://github.com/user-attachments/assets/7d5e4165-417d-44f7-883a-863cf2e8447f)
 
